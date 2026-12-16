@@ -29,7 +29,7 @@
 
 If you don't wanna come up with words to sign my ATA book, you can always tag my banner below! :D 
 
-![banner](banner641834.svg)
+![banner](banner809992.svg)
 
 
 ### [→ Click Here to Put Your Name! ←](https://github.com/Ilikegeodes/Ilikegeodes/issues/new?title=Add+my+username+to+the+banner!&body=Just+push+%27Create%27.+You+don%27t+need+to+do+anything+else.)
@@ -55,6 +55,7 @@ If you don't wanna come up with words to sign my ATA book, you can always tag my
 ###### [JevilIRL](https://github.com/JevilIRL) on 14/10/2026
 ###### [PT-Badges](https://github.com/PT-Badges) on 25/10/2026
 ###### [softtoyshark](https://github.com/softtoyshark) on 12/11/2026
+###### [startledspindles](https://github.com/startledspindles) on 16/12/2026
 <!--end usernames-->
 
 </details>
