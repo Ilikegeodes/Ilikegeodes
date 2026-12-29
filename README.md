@@ -5,22 +5,25 @@
  # Tis I Geode!
 
    <img src="https://tenor.com/view/ahh-gif-15540509531110086274.gif" width="150"/>
-</div>
+
 
 <div align="center">
+
   
 <div id="badges" align="center">
-      <img src="https://hits.sh/github.com/Ilikegeodes.svg?style=plastic&label=Targets&extraCount=-1800&labelColor=aa3ec5&color=D7BD00" alt="Visitor count"> 
+      <img src="https://hits.sh/github.com/Ilikegeodes.svg?style=plastic&label=Targets&extraCount=-1850&labelColor=aa3ec5&color=D7BD00" alt="Visitor count"> 
   <img src="https://hits.sh/github.com/Ilikegeodes.svg?style=plastic&label=PeopleIMugged&extraCount=1137&labelColor=CF323B&color=32CF68" alt="Visitor count"> 
   <img src="https://img.shields.io/github/followers/Ilikegeodes?style=plastic&label=Moots!&labelColor=6832cf&color=ba84ec" alt="Profile followers">
 
+ <br>
   <br>
+
+
+The Pet Stealer of <a href="https://github.com/title-town">@title-town</a> :D + Damian Wayne of  <a href="https://github.com/Ponytowns-rewards">@Ponytowns-Awards</a> and <a href="https://github.com/ponytowndetectivecomicawards">@Ponytowns-DC-awards</a>!
   <br>
   
-  
- I am the Pet Stealer of <a href="https://github.com/title-town">@title-town</a> :D And the Damian Wayne of  <a href="https://github.com/Ponytowns-rewards">@Ponytowns-Awards</a>
  
- ##### Pfp art by [Pomerou](https://www.youtube.com/@Pomerou)
+ ##### Pfp art made by [Pomerou](https://www.youtube.com/@Pomerou), tinted graphics by <a href="https://github.com/sketchyremorse">@sketchyremorse</a>
 </div>
   
 <div align="center">
@@ -28,12 +31,12 @@
 </div>
 
 <div align="center">
-
+  
 
 ## My Links :D
 
-[Strawpage](https://ilikegeodes.straw.page/)  [Artfight](https://artfight.net/~BlueberryGuy)   [ATA Book](https://ilikegeodes.atabook.org/)   [Toad Army](https://forms.gle/9bMnbvmW8XufVYS46)
-
+<a href="https://ilikegeodes/strawpage/"><img src="https://img.shields.io/badge/%20strawpage!-171F48?style=plastic&textColor=white"> </a><br> <a href="https://artfight.net/~BlueberryGuy"><img src="https://img.shields.io/badge/%20artfight!-CF323B?style=plastic&textColor=white"></a><br> <a href="https://ilikegeodes.atabook.org/"><img src="https://img.shields.io/badge/%20atabook!-6832cf?style=plastic&textColor=white"> </a><br> <a href="https://forms.gle/9bMnbvmW8XufVYS46"><img src="https://img.shields.io/badge/%20toad army!-419F52?style=plastic&textColor=white"> </a>
+ <br>
 
 If you don't wanna come up with words to sign my ATA book, you can always tag my banner below! :D 
 
@@ -41,6 +44,8 @@ If you don't wanna come up with words to sign my ATA book, you can always tag my
 
 
 ### [→ Click Here to Put Your Name! ←](https://github.com/Ilikegeodes/Ilikegeodes/issues/new?title=Add+my+username+to+the+banner!&body=Just+push+%27Create%27.+You+don%27t+need+to+do+anything+else.)
+
+ <br>
 
 <details>
 
@@ -68,10 +73,13 @@ If you don't wanna come up with words to sign my ATA book, you can always tag my
 
 </details>
 
-
 ###### Thank you for signing! :D (it semi-randomly places your name, sorry if yours gets covered 😭)
 
 ###### [Link to Add This to Your Own Github](https://github.com/BertPlasschaert/TaggableBanner)
+
+
+<img width="345" alt="Untitled96_Restored_20261025124106" src="https://github.com/user-attachments/assets/d352ae0a-d39d-4189-8a6a-73b2f6da86c8" />
+
 
 ---
 
@@ -84,17 +92,22 @@ Game Placeholder Gif:
   <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/abozanona/abozanona/output/pacman-contribution-graph.svg">
   <img alt="pacman contribution graph" src="https://raw.githubusercontent.com/abozanona/abozanona/output/pacman-contribution-graph.svg">
 </picture>
+ <br>
 
----
+<img alt="Untitled96_Restored_20261025125033" src="https://github.com/user-attachments/assets/95cd874e-d2f1-40f5-a4c3-29a34b6f4bad" /> 
+<img alt="Untitled96_Restored_20261025130752" src="https://github.com/user-attachments/assets/8cf0426a-bd4d-4027-942f-3c75c95434c7" />
+
+<img alt="Untitled96_Restored_20261025124347" src="https://github.com/user-attachments/assets/25c56c3f-85e1-441f-93ec-28a05125f489" />
+<br>
+  <br>
+
+  ---
+
 
 </h1>
 <div align="center">
   <img src="https://media3.giphy.com/media/v1.Y2lkPTc5MGI3NjExb2d6OGo4M3l5d3Vsa2F2YzNsNno4Y3FibnBnYWxhczE4dnZlcWp5ZyZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/Xd7QqFPv4IVAz8dnog/giphy.gif" width="300" height="300"/>
 </div>
-
-
---
-<div align="center">
 
 
 ### A Poem About Toads
@@ -220,6 +233,13 @@ Game Placeholder Gif:
 
 ---
 
+ <br>
+<img width="1000" height="393" alt="Untitled96_Restored_20261025125140" src="https://github.com/user-attachments/assets/58053b81-be66-48a1-8a65-74d8bf9f2652" />
+ <br>
+
+---
+
+
 ### :fire: My Stats :
 
 [![GitHub Streak](http://github-readme-streak-stats.herokuapp.com?user=ilikegeodes&theme=dark&background=000000)](https://git.io/streak-stats)
@@ -227,6 +247,15 @@ Game Placeholder Gif:
 [![My Stats](https://github-stats-ilikegeodes.vercel.app/api/stats.js?username=ilikegeodes)](https://github.com/ilikegeodes/github-stats)
 
 they arent very good lol 
+
+<p align="center">
+<img alt="Untitled96_Restored_20261025124734" src="https://github.com/user-attachments/assets/e6e79b10-7dd3-494d-8026-8c4c6549477f" />
+
+
+<img alt="Untitled96_Restored_20261025130752" src="https://github.com/user-attachments/assets/8cf0426a-bd4d-4027-942f-3c75c95434c7" />
+
+
+<img alt="Untitled96_Restored_20261025123521" src="https://github.com/user-attachments/assets/f8016b13-7160-4a09-a80e-23012c05b324" />
 
 ---
 
@@ -242,7 +271,9 @@ they arent very good lol
 Fun Fact About Me: My real (legal) name is actually Geode, with a name like that I had to roll with the aesthetic 😭. That's why my name is ilikegeodes instead of ilovegeodes, since it's not actually my favorite rock. :P
 
 Idk what else to put here might add some virtual pets 
-
+<br>
+<img alt="Untitled96_20261025103954" src="https://github.com/user-attachments/assets/2465d401-040c-4484-a52d-056431e66965" />
+</div>
 ---
 
 
