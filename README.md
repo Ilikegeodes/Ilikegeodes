@@ -4,6 +4,8 @@
 
  # Tis I Geode!
 
+ Tis I $\color{#171F48}{\texttt{Geode}}$
+
    <img src="https://tenor.com/view/ahh-gif-15540509531110086274.gif" width="150"/>
 
 
@@ -11,12 +13,13 @@
 
   
 <div id="badges" align="center">
-      <img src="https://hits.sh/github.com/Ilikegeodes.svg?style=plastic&label=Targets&extraCount=-1900&labelColor=aa3ec5&color=D7BD00" alt="Visitor count"> 
+      <img src="https://hits.sh/github.com/Ilikegeodes.svg?style=plastic&label=Targets&extraCount=-2050&labelColor=aa3ec5&color=D7BD00" alt="Visitor count"> 
   <img src="https://hits.sh/github.com/Ilikegeodes.svg?style=plastic&label=PeopleIMugged&extraCount=1137&labelColor=CF323B&color=32CF68" alt="Visitor count"> 
   <img src="https://img.shields.io/github/followers/Ilikegeodes?style=plastic&label=Moots!&labelColor=6832cf&color=ba84ec" alt="Profile followers">
 
  <br>
-  <br>
+   <br>
+
 
   <div align="center">
 
@@ -32,8 +35,6 @@ $\color{#3A375C}{\texttt{+}}$ $\color{#419F52}{\texttt{Damian Wayne}}$ $\color{#
 </tr>
 </table>
 
-  <br>
-  
  
  ##### Pfp art made by [Pomerou](https://www.youtube.com/@Pomerou), tinted graphics by <a href="https://github.com/sketchyremorse">@sketchyremorse</a>
 </div>
