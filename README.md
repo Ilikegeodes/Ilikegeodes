@@ -116,6 +116,24 @@ Game Placeholder Gif:
  <br>
 
 <img alt="Untitled96_Restored_20261025125033" src="https://github.com/user-attachments/assets/95cd874e-d2f1-40f5-a4c3-29a34b6f4bad" /> 
+
+<table>
+<tr>
+<td>
+  $\color{#419F52}{\texttt{mann do i}}$
+  $\color{#419F52}{\texttt{need a ”catch phrase“ now..?}}$
+  
+  $\color{#419F52}{\texttt{hmmmm... maybe}}$
+    $\color{#419F52}{\texttt{it can be:}}$
+  
+  $\color{#419F52}{\texttt{”give up ur pets, im mugging you!“}}$
+</td>
+  <td>
+    <img alt="Untitled96_Restored_20261025124613" src="https://github.com/user-attachments/assets/d06b3202-ae67-4d4b-9f2f-028a9e585d4f" /> 
+</td>
+</tr>
+</table>
+
 <img alt="Untitled96_Restored_20261025130752" src="https://github.com/user-attachments/assets/8cf0426a-bd4d-4027-942f-3c75c95434c7" />
 
 <img alt="Untitled96_Restored_20261025124347" src="https://github.com/user-attachments/assets/25c56c3f-85e1-441f-93ec-28a05125f489" />
