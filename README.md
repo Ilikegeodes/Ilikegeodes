@@ -4,7 +4,7 @@
 
  # Tis I Geode!
 
- $\color{#171F48}{\texttt{Tis}}$ $\color{#171F48}{\texttt{I}}$ $\color{#419F52}{\texttt{Geode}}$
+# $\color{#171F48}{\texttt{Tis}}$ $\color{#171F48}{\texttt{I}}$ $\color{#419F52}{\texttt{Geode}}$
 
    <img src="https://tenor.com/view/ahh-gif-15540509531110086274.gif" width="150"/>
 
