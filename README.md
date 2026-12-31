@@ -113,6 +113,9 @@ Game Placeholder Gif:
   <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/abozanona/abozanona/output/pacman-contribution-graph.svg">
   <img alt="pacman contribution graph" src="https://raw.githubusercontent.com/abozanona/abozanona/output/pacman-contribution-graph.svg">
 </picture>
+
+Guys I did it, game is at the bottom of the page bc its FAT. It lags my whole github and it was not worth it. I should have just chosen a cookie clicker.
+
  <br>
 
  <img alt="Untitled96_Restored_20261025130752" src="https://github.com/user-attachments/assets/8cf0426a-bd4d-4027-942f-3c75c95434c7" />
