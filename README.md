@@ -118,19 +118,36 @@ Game Placeholder Gif:
  <img alt="Untitled96_Restored_20261025130752" src="https://github.com/user-attachments/assets/8cf0426a-bd4d-4027-942f-3c75c95434c7" />
 <img alt="Untitled96_Restored_20261025125033" src="https://github.com/user-attachments/assets/95cd874e-d2f1-40f5-a4c3-29a34b6f4bad" /> 
 
+<br>
+
 <table>
 <tr>
 <td>
-  $\color{#419F52}{\texttt{Special Shoutout to Sketchyremorse!}}$
-  $\color{#419F52}{\texttt{Thanks for the gift and making these}}$
-  $\color{#419F52}{\texttt{GH graphics for me! :D}}$
+  
+ $\color{#6832cf}{\texttt{Special Shoutout to Sketchyremorse!}}$
+  
+  $\color{#6832cf}{\texttt{Thanks for the gift and making the}}$
+  
+  $\color{#6832cf}{\texttt{GH graphics for me! :D}}$
 
-   <br>
+  <br>
    
-  $\color{#419F52}{\texttt{Special Mentions also go to…}}$
-  $\color{#419F52}{\texttt{My twin from another universe…}}$
-  $\color{#419F52}{\texttt{Expert Animal Stealer!}}$
-</td>
+  $\color{#171F48}{\texttt{Special Mentions also go to…}}$
+  
+  $\color{#171F48}{\texttt{My less cool twin brother}}$
+
+  $\color{#171F48}{\texttt{from another universe…}}$
+  
+  $\color{#171F48}{\texttt{Expert Animal Stealer!}}$
+
+  <br>
+
+  $\color{#419F52}{\texttt{Also everyone I chill with}}$
+  
+  $\color{#419F52}{\texttt{+ my green names!}}$
+
+  $\color{#419F52}{\texttt{and ofc to toads}}$
+  </td>
   <td>
     <img alt="Untitled96_Restored_20261025124613" src="https://github.com/user-attachments/assets/d06b3202-ae67-4d4b-9f2f-028a9e585d4f" /> 
 </td>
