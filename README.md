@@ -115,6 +115,8 @@ Game Placeholder Gif:
 </picture>
  <br>
 
+ <img alt="Untitled96_Restored_20261025130752" src="https://github.com/user-attachments/assets/8cf0426a-bd4d-4027-942f-3c75c95434c7" />
+
 <img alt="Untitled96_Restored_20261025125033" src="https://github.com/user-attachments/assets/95cd874e-d2f1-40f5-a4c3-29a34b6f4bad" /> 
 
 <table>
