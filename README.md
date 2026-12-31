@@ -3,7 +3,7 @@
   <img alt="Untitled96_20261025103832" src="https://github.com/user-attachments/assets/c6b7a661-d87d-419a-abe0-60f5570ce98d" />
 
 
-# Tis I $\color{#419F52}{\texttt{Geode}}$
+# $\color{#171F48}{\texttt{Tis}}$ $\color{#171F48}{\texttt{I}}$ $\color{#419F52}{\texttt{Geode}}$
 
    <img src="https://tenor.com/view/ahh-gif-15540509531110086274.gif" width="150"/>
 
@@ -47,7 +47,20 @@ $\color{#3A375C}{\texttt{+}}$ $\color{#419F52}{\texttt{Damian Wayne}}$ $\color{#
 
 ## My Links :D
 
-<a href="https://ilikegeodes/strawpage/"><img src="https://img.shields.io/badge/%20strawpage!-171F48?style=plastic&textColor=white"> </a><br> <a href="https://artfight.net/~BlueberryGuy"><img src="https://img.shields.io/badge/%20artfight!-CF323B?style=plastic&textColor=white"></a><br> <a href="https://ilikegeodes.atabook.org/"><img src="https://img.shields.io/badge/%20atabook!-6832cf?style=plastic&textColor=white"> </a><br> <a href="https://forms.gle/9bMnbvmW8XufVYS46"><img src="https://img.shields.io/badge/%20toad army!-419F52?style=plastic&textColor=white"> </a>
+<table>
+  <tr>
+   <td>
+  $\color{#171F48}{\texttt{ MY }}$ $\color{#419F52}{\texttt{LINKS}}$
+       $\color{#171F48}{\texttt{ !! }}$
+       <br>
+       <br>
+       <a href="https://ilikegeodes/strawpage/"><img src="https://img.shields.io/badge/%20strawpage!-171F48?style=plastic&textColor=white"> </a><br>
+       <a href="https://artfight.net/~BlueberryGuy"><img src="https://img.shields.io/badge/%20artfight!-CF323B?style=plastic&textColor=white"> </a><br>
+       <a href="https://ilikegeodes.atabook.org/"><img src="https://img.shields.io/badge/%20atabook!-6832cf?style=plastic&textColor=white"> </a><br>
+       <a href="https://forms.gle/9bMnbvmW8XufVYS46"><img src="https://img.shields.io/badge/%20toad army!-419F52?style=plastic&textColor=white"> </a>
+   </td>
+  </tr>
+</table>
  <br>
 
 If you don't wanna come up with words to sign my ATA book, you can always tag my banner below! :D 
