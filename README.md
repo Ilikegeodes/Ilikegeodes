@@ -25,15 +25,13 @@
 <td>
 $\color{#171F48}{\texttt{The}}$ $\color{#419F52}{\texttt{Pet Stealer}}$ $\color{#3A375C}{\texttt{of}}$
 <a href="https://github.com/title-town">@titletown</a>
-$\color{#3A375C}{\texttt{and the}}$ $\color{#419F52}{\texttt{Damian Wayne}}$ $\color{#3A375C}{\texttt{of}}$ 
-<a href="https://github.com/Ponytowns-Rewards">@Ponytowns-Awards</a> + <a href="https://github.com/ponytowndetectivecomicawards">@Ponytowns-DC-awards</a>
+$\color{#3A375C}{\texttt{+}}$ $\color{#419F52}{\texttt{Damian Wayne}}$ $\color{#3A375C}{\texttt{of}}$ 
+<a href="https://github.com/Ponytowns-Rewards">@Ponytowns-Awards</a> and <a href="https://github.com/ponytowndetectivecomicawards">@Ponytowns-DC-awards</a>
   $\color{#171F48}{\texttt{ :D}}$
 </td>
 </tr>
 </table>
 
-
-The Pet Stealer of <a href="https://github.com/title-town">@title-town</a> :D + Damian Wayne of  <a href="https://github.com/Ponytowns-rewards">@Ponytowns-Awards</a> and <a href="https://github.com/ponytowndetectivecomicawards">@Ponytowns-DC-awards</a>!
   <br>
   
  
