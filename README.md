@@ -2,9 +2,8 @@
   
   <img alt="Untitled96_20261025103832" src="https://github.com/user-attachments/assets/c6b7a661-d87d-419a-abe0-60f5570ce98d" />
 
- # Tis I Geode!
 
-# $\color{#171F48}{\texttt{Tis}}$ $\color{#171F48}{\texttt{I}}$ $\color{#419F52}{\texttt{Geode}}$
+# Tis I $\color{#419F52}{\texttt{Geode}}$
 
    <img src="https://tenor.com/view/ahh-gif-15540509531110086274.gif" width="150"/>
 
