@@ -127,11 +127,15 @@ Guys I did it, game is at the bottom of the page bc its FAT. It lags my whole gi
 <tr>
 <td>
   
- $\color{#6832cf}{\texttt{Special Shoutout to Sketchyremorse!}}$
+  $\color{#6832cf}{\texttt{Special Shoutout to Sketchyremorse!}}$
   
   $\color{#6832cf}{\texttt{Thanks for the gift and making the}}$
   
   $\color{#6832cf}{\texttt{GH graphics for me! :D}}$
+
+  $\color{#6832cf}{\texttt{Also for singlehandedly}}$
+
+  $\color{#6832cf}{\texttt{funding the readme economy lol}}$
 
   <br>
    
